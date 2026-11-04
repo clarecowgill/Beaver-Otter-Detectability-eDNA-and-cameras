@@ -6,7 +6,7 @@ This repository contains all data and code required to reproduce analyses from:
 
 **"Environmental DNA and camera traps capture different ecological signals of beaver and otter spatial and temporal activity"**
 
-This study integrates **riverine environmental DNA (12S metabarcoding)** with **year-round camera trapping** to investigate the spatial and temporal ecology of **Eurasian beaver (*Castor fiber*)** and **Eurasian otter (*Lutra lutra*)**.
+This study integrates **freshwater environmental DNA sampling (12S metabarcoding)** with **year-round camera trapping** to investigate the spatial and temporal ecology of **Eurasian beaver (*Castor fiber*)** and **Eurasian otter (*Lutra lutra*)**.
 
 The repository contains the complete analytical workflow used to:
 
