@@ -8,9 +8,9 @@ This repository contains all data and code required to reproduce analyses from:
 
 This study integrates **freshwater environmental DNA sampling (12S metabarcoding)** with **year-round camera trapping** to investigate the spatial and temporal ecology of **Eurasian beaver (*Castor fiber*)** and **Eurasian otter (*Lutra lutra*)**.
 
-The repository contains the complete analytical workflow used to:
+The repository contains the workflow used to:
 
-* process raw eDNA metabarcoding data
+* process eDNA metabarcoding data
 * compare biodiversity detected by eDNA and camera traps
 * quantify temporal and spatial patterns in species detections
 * characterise behavioural activity from camera trap observations
