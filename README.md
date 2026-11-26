@@ -33,7 +33,7 @@ The repository contains the workflow used to:
 
 ### eDNA
 
-* **`Cropton_blast98_denoise.tsv`**
+* **`edna_raw.tsv`**
   Raw denoised 12S metabarcoding read table containing taxonomic assignments for all samples.
 
 * **`blank_association.csv`**
