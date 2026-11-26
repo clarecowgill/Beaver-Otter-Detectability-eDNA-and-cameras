@@ -43,8 +43,8 @@ lod_wide$species <- NULL
 crop <- lod_wide
 crop = crop[, sapply(crop, is.numeric)]
 
-# 0.1% threshold of total reads in a sample:
-crop[t(t(crop) / colSums(crop)) < 0.001] = 0
+# 0.05% threshold of total reads in a sample:
+crop[t(t(crop) / colSums(crop)) < 0.0005] = 0
 
 # drop OTUs with no reads:
 crop = crop[rowSums(crop[, !colnames(crop) %in% 'taxonomy']) != 0, ]
