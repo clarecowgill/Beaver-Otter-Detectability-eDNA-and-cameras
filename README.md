@@ -65,7 +65,7 @@ The repository contains the workflow used to:
 
 These datasets are generated during the processing workflow and are provided to facilitate reproducibility without requiring users to rerun the complete filtering pipeline.
 
-* **`cropton_edna_filtered.csv`**
+* **`crop_filtered.csv`**
   Filtered eDNA read table following contamination removal, species-specific limit of detection filtering, proportional read thresholding and removal of unassigned taxa.
 
 * **`cropton_edna_proportions.csv`**
